@@ -1,0 +1,18 @@
+HEADS ADABCB
+
+START ****** MOVE @@*@@* DUDDUD
+
+MOVE ##*##* MOVE @@*@@* DUDDUD
+MOVE @@*@@* IN ****** UDUUDU
+
+IN @@@@@@ IN ****** UDRUDL
+IN @@#@@# IN ##@##@ UDRUDL
+
+IN __#__# IN **@**@ SSRSSL
+
+IN __@__@ VERT ****** SSLSSR
+
+VERT __@__@ VERT ****** SSUSSD
+VERT __#__# VERT **@**@ SSUSSD
+
+VERT ______ STOP ****** SSSSSS
