@@ -1,0 +1,24 @@
+HEADS ADABCBABCD
+
+START ********** MOVE @@*@@***** DUDDUDSSSS
+
+MOVE ##*##***** MOVE @@*@@***** DUDDUDSSSS
+MOVE @@*@@***** IN ********** UDUUDUSSSS
+
+IN @@@@@@**** IN ********** UDRUDLSSSS
+IN @@#@@#**** IN ##@##@**** UDRUDLSSSS
+
+IN __#__#**** IN **@**@**** SSRSSLSSSS
+
+IN __@__@**** VERT ********** SSLSSRSSSS
+
+VERT __@__@**** VERT ********** SSUSSDSSSS
+VERT __#__#**** VERT **@**@**** SSUSSDSSSS
+
+VERT ______**** DIAG1 ******@@@@ SSSSSSDDUU
+
+DIAG1 ********** DIAG2 ********** SSSSSSRLLR
+DIAG2 ******#### DIAG1 ******@@@@ SSSSSSDDUU
+DIAG2 ******@@@@ DIAG1 ********** SSSSSSDDUU
+
+DIAG2 ******____ STOP ********** SSSSSSSSSS
