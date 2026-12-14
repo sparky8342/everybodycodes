@@ -1,13 +1,13 @@
-HEADS ADA
+HEADS ADABCB
 
-START *** MOVE @@* DUD
+START ****** MOVE @@*@@* DUDDUD
 
-MOVE ##* MOVE @@* DUD
-MOVE @@* RIGHT *** UDU
+MOVE ##*##* MOVE @@*@@* DUDDUD
+MOVE @@*@@* IN ****** UDUUDU
 
-RIGHT @@@ RIGHT *** UDR
-RIGHT @@# RIGHT ##@ UDR
+IN @@@@@@ IN ****** UDRUDL
+IN @@#@@# IN ##@##@ UDRUDL
 
-RIGHT __# RIGHT **@ SSR
+IN __#__# IN **@**@ SSRSSL
 
-RIGHT ___ STOP *** SSS
+IN __@__@ STOP ****** SSSSSS
