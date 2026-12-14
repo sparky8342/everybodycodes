@@ -1,0 +1,13 @@
+HEADS ADA
+
+START *** MOVE @@* DUD
+
+MOVE ##* MOVE @@* DUD
+MOVE @@* RIGHT *** UDU
+
+RIGHT @@@ RIGHT *** UDR
+RIGHT @@# RIGHT ##@ UDR
+
+RIGHT __# RIGHT **@ SSR
+
+RIGHT ___ STOP *** SSS
