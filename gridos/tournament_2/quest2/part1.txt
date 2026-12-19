@@ -1,0 +1,21 @@
+HEADS AA
+
+START .. START ** RR
+START ## START ** RR
+START || COPYD ** LR
+
+COPYD #* COPYD *# DD
+COPYD .* COPYD ** DD
+COPYD __ UP ** LR
+
+UP ** UP2 ** UU
+
+UP2 __ STOP ** SS
+UP2 #* COPYU *# UU
+UP2 .* COPYU ** UU
+
+COPYU #* COPYU *# UU
+COPYU .* COPYU ** UU
+COPYU __ DOWN ** LR
+
+DOWN ** COPYD ** DD
