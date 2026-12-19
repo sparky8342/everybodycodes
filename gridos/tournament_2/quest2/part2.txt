@@ -1,0 +1,17 @@
+HEADS EEEE
+
+START **** START2 **** LLRR
+START2 **** COPY1 **** UDUD
+
+COPY1 #*** COPY1 *### UDUD
+COPY1 .*** COPY1 **** UDUD
+COPY1 ____ MOVE1 **** LLRR
+
+MOVE1 **** COPY2 **** DUDU
+
+COPY2 #*** COPY2 *### DUDU
+COPY2 .*** COPY2 **** DUDU
+COPY2 ---- MOVE2 **** LLRR
+COPY2 ____ STOP **** SSSS
+
+MOVE2 **** COPY1 **** UDUD
